@@ -12,15 +12,19 @@ Maintain a centralized repository for notes and bookmarks.
 
 ## Use Cases
 
-UC1: Manage Courses
+### UC1: Manage Courses
+
 Description: Users can add, edit, or remove courses they are enrolled in.
+
 Functional Requirements:
-FR1: The system shall allow users to add new courses with details such as course name, instructor, and schedule.
-FR2: The system shall enable users to edit existing course information.
-FR3: The system shall provide an option to remove a course from the list.
+* FR1: The system shall allow users to add new courses with details such as course name, instructor, and schedule.
+* FR2: The system shall enable users to edit existing course information.
+* FR3: The system shall provide an option to remove a course from the list.
+
 Non-Functional Requirements:
 NFR1: The system shall ensure that course management operations are completed within 2 seconds.
-UC2: Organize Notes
+
+### UC2: Organize Notes
 Description: Users can create, edit, and categorize notes related to their courses.
 Functional Requirements:
 FR4: The system shall allow users to create new notes and associate them with specific courses.
