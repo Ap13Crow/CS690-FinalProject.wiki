@@ -9,3 +9,29 @@ UC1: Collect passenger data
 ...
 ...
 ...
+
+**Programs:**
+
+- Calendar
+- Multiple notebooks
+- Programming course dahsboard
+
+
+
+**Tasks:**
+
+- Following online courses
+    - Spanish
+    - programming
+    - marketing
+- Taking and storing notes (P: on several notebooks in random files and some bookmarked webpages)
+- Bookmarking web pages
+- Checking course progress (finished modules and lessons)
+- Evaluating notifications (P: keep track of what is mastered and what needs work")
+
+
+**Alternatives solutions:**
+
+Mark: tracking learning progress in programming in a spreadsheet (P: considered to be too much effort)
+
+Carla: keeping a "new words list for Spanish" for easy revision (P: keeping that list in a fixed place)
