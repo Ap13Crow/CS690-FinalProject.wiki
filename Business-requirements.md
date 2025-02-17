@@ -1,5 +1,5 @@
 
-We create a software that helps ... _to solve some problem_ ...
+We create a software that helps to track and manage the learning progress for a more efficient and effective learning progress.
 
 ## Use Cases
 
